@@ -1,0 +1,189 @@
+/*
+===============================================================================
+                                Author: cRash
+                            Date: April 25th, 2026
+                Comments: Special thanks to Kate and everyone 
+                who's ever believed in me -- you're the best!
+===============================================================================
+                                                               :
+                                                              ::
+                                                             ::
+                                                             ::
+                                                            ::
+                                                            ::
+                                              __           ::
+                   _..-'/-¯¯--/_          ,.--. ''.     |`\=,..
+                -:--.---''-..  /_         |\\_\..  \    `-.=._/
+                .-|¯         '.  \         \_ \-`/\ |    ::`
+                  /  @  \      \  -_   _..--|-\¯¯``'--.-/_\
+                  |   .-'|      \  \\-'\_/     ¯/-.|-.\_\_/
+                  \_./` /        \_//-''/    .-'
+                       |           '-/'@====/              _.--.
+                   __.'             /¯¯'-. \-'.          _/   /¯'
+                .''____|   /       |'--\__\/-._        .'    |
+                 \ \_. \  |       _| -/        \-.__  /     /
+                  \___\ '/   _.  ('-..| /       '_  ''   _.'
+                        /  .'     ¯¯¯¯ /        | ``'--''
+                       (  / ¯```¯¯¯¯¯|-|        |
+                        \ \_.         \ \      /
+                         \___\         '.'.   /
+                                         /    |
+                                        /   .'
+                                       /  .' |
+                                     .'  / \  \
+                                    /___| /___'
+===============================================================================
+"
+                               ==Phrack Inc.==
+
+                    Volume One, Issue 7, Phile 3 of 10
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+The following was written shortly after my arrest...
+
+                       \/\The Conscience of a Hacker/\/
+
+                                      by
+
+                               +++The Mentor+++
+
+                          Written on January 8, 1986
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+        Another one got caught today, it's all over the papers.  "Teenager
+Arrested in Computer Crime Scandal", "Hacker Arrested after Bank Tampering"...
+        Damn kids.  They're all alike.
+
+        But did you, in your three-piece psychology and 1950's technobrain,
+ever take a look behind the eyes of the hacker?  Did you ever wonder what
+made him tick, what forces shaped him, what may have molded him?
+        I am a hacker, enter my world...
+        Mine is a world that begins with school... I'm smarter than most of
+the other kids, this crap they teach us bores me...
+        Damn underachiever.  They're all alike.
+
+        I'm in junior high or high school.  I've listened to teachers explain
+for the fifteenth time how to reduce a fraction.  I understand it.  "No, Ms.
+Smith, I didn't show my work.  I did it in my head..."
+        Damn kid.  Probably copied it.  They're all alike.
+
+        I made a discovery today.  I found a computer.  Wait a second, this is
+cool.  It does what I want it to.  If it makes a mistake, it's because I
+screwed it up.  Not because it doesn't like me...
+                Or feels threatened by me...
+                Or thinks I'm a smart ass...
+                Or doesn't like teaching and shouldn't be here...
+        Damn kid.  All he does is play games.  They're all alike.
+
+        And then it happened... a door opened to a world... rushing through
+the phone line like heroin through an addict's veins, an electronic pulse is
+sent out, a refuge from the day-to-day incompetencies is sought... a board is
+found.
+        "This is it... this is where I belong..."
+        I know everyone here... even if I've never met them, never talked to
+them, may never hear from them again... I know you all...
+        Damn kid.  Tying up the phone line again.  They're all alike...
+
+        You bet your ass we're all alike... we've been spoon-fed baby food at
+school when we hungered for steak... the bits of meat that you did let slip
+through were pre-chewed and tasteless.  We've been dominated by sadists, or
+ignored by the apathetic.  The few that had something to teach found us will-
+ing pupils, but those few are like drops of water in the desert.
+
+        This is our world now... the world of the electron and the switch, the
+beauty of the baud.  We make use of a service already existing without paying
+for what could be dirt-cheap if it wasn't run by profiteering gluttons, and
+you call us criminals.  We explore... and you call us criminals.  We seek
+after knowledge... and you call us criminals.  We exist without skin color,
+without nationality, without religious bias... and you call us criminals.
+You build atomic bombs, you wage wars, you murder, cheat, and lie to us
+and try to make us believe it's for our own good, yet we're the criminals.
+
+        Yes, I am a criminal.  My crime is that of curiosity.  My crime is
+that of judging people by what they say and think, not what they look like.
+My crime is that of outsmarting you, something that you will never forgive me
+for.
+
+        I am a hacker, and this is my manifesto.  You may stop this individual,
+but you can't stop us all... after all, we're all alike.
+
+                               +++The Mentor+++
+"
+===============================================================================
+                                 .,ad88888ba,.    
+                             .,ad8888888888888a,  
+                            d8P"""98888P"""98888b,
+                            9b    d8888,    `9888B
+                          ,d88aaa8888888b,,,d888P'
+                         d8888888888888888888888b 
+                        d888888P""98888888888888P 
+                        88888P'    9888888888888  
+                        `98P'       9888888888P'  
+                                     `"9888P"'    
+                                        `"'
+===============================================================================
+*/
+
+/* Bloom Protocol PoC — C# Dashboard (mirrors the shared theme) */
+
+:root {
+  --bg-primary: #0d1117; --bg-secondary: #161b22; --bg-tertiary: #1c2333;
+  --bg-card: #1c2333; --bg-input: #0d1117;
+  --border: #30363d; --border-focus: #58a6ff;
+  --text-primary: #e6edf3; --text-secondary: #8b949e; --text-muted: #6e7681;
+  --accent: #58a6ff; --accent-hover: #79c0ff;
+  --green: #3fb950; --green-bg: rgba(63,185,80,.12);
+  --orange: #d29922; --orange-bg: rgba(210,153,34,.12);
+  --purple: #bc8cff; --purple-bg: rgba(188,140,255,.12);
+  --cyan: #39d2c0; --cyan-bg: rgba(57,210,192,.12);
+  --red: #f85149; --red-bg: rgba(248,81,73,.12);
+  --font-mono: 'JetBrains Mono','Fira Code',monospace;
+  --font-sans: 'Inter',-apple-system,sans-serif;
+  --radius: 8px; --radius-sm: 4px;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:14px}
+body{font-family:var(--font-sans);background:var(--bg-primary);color:var(--text-primary);line-height:1.5;min-height:100vh}
+.header{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:var(--bg-secondary);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+.header__logo{display:flex;align-items:center;gap:10px}.header__logo svg{width:28px;height:28px}
+.header__title{font-size:1.2rem;font-weight:700}.header__subtitle{color:var(--text-secondary);font-size:.8rem}
+.header__status{display:flex;align-items:center;gap:8px;font-size:.85rem}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--text-muted)}.status-dot.active{background:var(--green);box-shadow:0 0 6px var(--green)}
+.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px;padding:16px 24px;max-width:1800px;margin:0 auto}
+.card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;animation:fadeIn .3s ease}
+.card__header{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--bg-secondary)}
+.card__title{font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:8px}
+.card__badge{font-size:.7rem;padding:2px 8px;border-radius:12px;font-weight:500}
+.badge-green{background:var(--green-bg);color:var(--green)}.badge-orange{background:var(--orange-bg);color:var(--orange)}
+.badge-purple{background:var(--purple-bg);color:var(--purple)}.badge-cyan{background:var(--cyan-bg);color:var(--cyan)}
+.card__body{padding:16px;font-size:.85rem}
+.kv-grid{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:baseline}
+.kv-label{color:var(--text-secondary);font-size:.8rem;white-space:nowrap}
+.kv-value{font-family:var(--font-mono);font-size:.8rem;word-break:break-all}
+.kv-value.accent{color:var(--accent)}.kv-value.green{color:var(--green)}.kv-value.purple{color:var(--purple)}.kv-value.cyan{color:var(--cyan)}
+.data-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.data-table th{text-align:left;padding:6px 8px;color:var(--text-secondary);font-weight:500;border-bottom:1px solid var(--border)}
+.data-table td{padding:6px 8px;border-bottom:1px solid rgba(48,54,61,.5);font-family:var(--font-mono);font-size:.78rem}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--bg-secondary);color:var(--text-primary);font-size:.8rem;cursor:pointer;transition:all .15s;font-family:var(--font-sans)}
+.btn:hover{background:var(--bg-tertiary);border-color:var(--border-focus)}
+.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}.btn-primary:hover{background:var(--accent-hover)}
+.btn-sm{padding:4px 10px;font-size:.75rem}.btn-group{display:flex;gap:6px;flex-wrap:wrap}
+input[type="text"],select{padding:6px 10px;background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius-sm);color:var(--text-primary);font-size:.8rem;font-family:var(--font-sans);outline:none}
+input[type="text"]:focus,select:focus{border-color:var(--border-focus)}
+.message-list{max-height:260px;overflow-y:auto;display:flex;flex-direction:column;gap:4px}
+.message-item{padding:6px 10px;border-radius:var(--radius-sm);background:var(--bg-primary);font-size:.8rem}
+.message-item__meta{color:var(--text-muted);font-size:.7rem;margin-bottom:2px}
+.message-item__from{color:var(--accent);font-family:var(--font-mono)}
+.hex-block{background:var(--bg-primary);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px;font-family:var(--font-mono);font-size:.75rem;line-height:1.6;overflow-x:auto;word-break:break-all;color:var(--cyan)}
+.steps{display:flex;flex-direction:column;gap:8px}.step{display:flex;gap:10px;align-items:flex-start}
+.step__number{min-width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;flex-shrink:0}
+.step__title{font-weight:600;font-size:.82rem}.step__detail{color:var(--text-secondary);font-size:.78rem}
+.section-label{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--text-muted);margin:12px 0 6px}.section-label:first-child{margin-top:0}
+.peer-list{display:flex;flex-wrap:wrap;gap:6px}
+.peer-chip{padding:4px 10px;border-radius:12px;background:var(--bg-primary);border:1px solid var(--border);font-family:var(--font-mono);font-size:.72rem;color:var(--accent)}
+.muted{color:var(--text-muted)}.green{color:var(--green)}.mt-2{margin-top:8px}.mt-3{margin-top:12px}.mb-2{margin-bottom:8px}
+.gap-2{gap:8px}.flex{display:flex}.w-full{width:100%}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.dashboard{grid-template-columns:1fr;padding:12px}.header{padding:10px 12px}}
